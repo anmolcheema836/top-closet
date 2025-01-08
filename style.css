@@ -42,14 +42,17 @@ body {
 }
 
 #nav-part1 {
-    /* background: red; */
-    height: 82px;
-    overflow: hidden;
+    height: 80px; /* Match the image height */
+    overflow: hidden; /* Optional, to hide excess content */
 }
 
-#nav-part1 svg {
-    display: block;
+#nav-part1 img {
+    height: 80px;
+    width: 200px;
+    object-fit: cover; /* Corrected from display: cover */
+    padding-bottom: 40px;
 }
+
 
 #nav #nav-part2 {
     display: flex;
@@ -424,11 +427,7 @@ body {
     align-items: center;
 }
 
-#footer #logo img {
-    height: 270px;
-    width: 270px;
-    object-fit: cover;
-}
+
 
 #footer #logo #copyright {
     margin-top: 90px;
@@ -712,31 +711,37 @@ body {
         font-weight: 500;
     }
     
-    #footer #logo{
+    #footer #logo {
         width: 100%;
         display: flex;
         flex-direction: column;
         align-items: center;
+        justify-content: center;  /* Ensures the content is centered vertically */
+        padding: 20px 0; /* Add padding for spacing if needed */
     }
     
     #footer #logo img {
+        width: 100%; /* Makes the image responsive, scales to the container width */
         height: auto;
-        width: 40%;
-        object-fit: cover;
+        object-fit: cover; /* Ensures the logo maintains its aspect ratio */
     }
     
     #footer #logo #copyright {
         margin-top: 15px;
         display: flex;
+        justify-content: center;  /* Ensures the copyright text is centered */
+        align-items: center;  /* Centers the text vertically */
     }
     
-    #footer #logo #copyright a{
+    #footer #logo #copyright a {
         padding: 0 15px;
         text-decoration: none;
         color: #000;
         opacity: 0.5;
         text-align: center;
+        font-size: 14px;  /* Adjust font size if needed */
     }
+    
     
     #footer #nitty{
         display: flex;
